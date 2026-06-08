@@ -1,0 +1,276 @@
+/* ==========================================================================
+   1. GLOBAL STYLES (Modul 9 - Mengatur Style Umum & Reset)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* CSS Box Model (Modul 10) */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9; /* Warna latar belakang umum */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   2. HALAMAN LOGIN (Modul 9 & Modul 10 - Flexbox & Box Model)
+   ========================================================================== */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e73df, #224abe); /* Gradient background */
+}
+
+.login-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15); /* Efek bayangan */
+}
+
+.login-container h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #4e73df;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+/* Pseudo-class :focus (Modul 9 & 10) */
+.form-control:focus {
+    border-color: #4e73df;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(78, 115, 223, 0.25);
+}
+
+/* ==========================================================================
+   3. NAVIGATION BAR (Modul 10 & 11 - Fixed Positioning & Flexbox)
+   ========================================================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b; /* Warna gelap ala Bootstrap slate */
+    padding: 15px 40px;
+    color: white;
+    position: sticky; /* Sticky Positioning agar menempel saat di-scroll (Modul 10) */
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Pseudo-class :hover (Modul 9) */
+.nav-links a:hover {
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   4. UTAMA & DASHBOARD CONTAINER (Modul 10 - Box Model)
+   ========================================================================== */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.jumbotron {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+}
+
+.jumbotron h1 {
+    font-size: 32px;
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    margin-bottom: 25px;
+    font-size: 24px;
+    color: #334155;
+    border-left: 5px solid #4e73df;
+    padding-left: 10px;
+}
+
+/* ==========================================================================
+   5. GRID KATALOG PRODUK (Modul 10 - CSS Grid & Responsif)
+   ========================================================================== */
+.product-grid {
+    display: grid;
+    /* Otomatis membagi kolom berdasarkan lebar layar (Responsive tanpa Media Queries) */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px; /* Jarak antar kartu produk */
+}
+
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden; /* Memastikan gambar tidak keluar border-radius */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek Hover Card */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Memotong gambar secara proporsional */
+    background-color: #f1f5f9;
+}
+
+.product-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Membuat konten infobox memenuhi sisa kartu */
+}
+
+.product-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.product-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Mendorong harga dan tombol ke paling bawah */
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #4e73df;
+    margin-bottom: 15px;
+}
+
+/* ==========================================================================
+   6. TOMBOL / BUTTONS (Modul 9 & 10 - Pseudo-class)
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.btn-primary {
+    background-color: #4e73df;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #2e59d9;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #4e73df;
+    color: #4e73df;
+}
+
+.btn-outline:hover {
+    background-color: #4e73df;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    color: white;
+    font-size: 14px;
+    padding: 8px 16px;
+}
+
+.btn-danger:hover {
+    background-color: #dc2626;
+}
+
+/* ==========================================================================
+   7. MEDIA QUERIES (Modul 10 - Responsivitas Layar Kecil/HP)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; /* Mengubah navigasi menjadi vertikal pada HP */
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .container {
+        margin: 20px auto;
+    }
+    
+    .jumbotron {
+        padding: 20px;
+    }
+}

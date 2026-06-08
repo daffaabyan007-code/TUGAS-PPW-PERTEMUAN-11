@@ -1,0 +1,25 @@
+/* ===================== GLOBAL ===================== */
+body {
+    background-color: #f8f9fa; /* Warna dasar abu-abu terang Bootstrap */
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===================== CARD PRODUK ===================== */
+.card-img-top {
+    height: 150px; /* Membatasi tinggi foto agar seragam */
+    object-fit: cover; /* Memotong foto secara proporsional agar tidak gepeng/kaku */
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #6c757d; /* Mengubah warna teks deskripsi menjadi abu-abu redup */
+}
+
+/* ===================== TOMBOL ===================== */
+.btn-success {
+    border-radius: 20px; /* Membuat sudut tombol "Beli" jadi membulat/oval */
+}

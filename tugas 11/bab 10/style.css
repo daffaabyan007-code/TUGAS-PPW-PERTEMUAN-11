@@ -1,0 +1,73 @@
+/* ================= LOGIN PAGE STYLE (MODUL 10) ================= */
+.login-page {
+    display: flex;                  /* Mengaktifkan mode Flexbox */
+    justify-content: center;         /* Meratakan kontainer login secara horizontal (tengah) */
+    align-items: center;             /* Meratakan kontainer login secara vertikal (tengah) */
+    height: 100vh;                   /* Memenuhi 100% tinggi layar viewport */
+    background-color: #f3f3f3;       /* Latar belakang abu-abu terang */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;                   /* Ruang di dalam kotak form */
+    width: 320px;                    /* Lebar baku kotak form */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Efek bayangan halus */
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;                  /* Membuat label turun ke bawah berbentuk blok */
+    margin: 12px 0 6px;              /* Mengatur jarak box model luar label */
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    /* Memastikan padding tidak merusak total lebar 100% input */
+    box-sizing: border-box;          
+}
+
+button {
+    width: 100%;
+    background-color: #4caf50;       /* Warna tombol hijau */
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Transisi halus saat di-hover */
+}
+
+/* Pseudo-class dasar untuk interaksi tombol */
+button:hover {
+    background-color: #45a049;       /* Warna berubah sedikit lebih gelap saat kursor melayang */
+}
+
+button:active {
+    background-color: #3e8e41;       /* Warna saat tombol ditekan/diklik */
+}
+
+/* RESPONSIVE MEDIA QUERIES (Untuk Layar Handphone Sangat Kecil) */
+@media (max-width: 400px) {
+    .login-container {
+        width: 90%;                  /* Mengubah ukuran menjadi fleksibel persen pada layar kecil */
+        padding: 20px;               /* Memperkecil padding dalam agar muat di layar hp */
+    }
+}
